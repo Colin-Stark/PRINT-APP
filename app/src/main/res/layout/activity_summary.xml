@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Summary">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="32dp"
+        android:paddingVertical="50dp">
+
+        <!--        Header beginning-->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp"
+            android:text="@string/orderConfirmHeader"
+            android:gravity="center"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+        <!--        Header Ending-->
+
+        <!--        Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@android:color/darker_gray"
+            android:layout_marginBottom="16dp"/>
+        <!--        Divider Ending-->
+
+
+        <!--        Check Mark Icon-->
+        <com.google.android.material.button.MaterialButton
+            style="?attr/materialIconButtonFilledStyle"
+            android:id="@+id/check"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_gravity="center"
+            android:backgroundTint="@color/green"
+            app:icon="@drawable/outline_check_24"
+            app:iconTint="@color/white"
+            app:iconSize="80dp"
+            app:iconGravity="textStart"/>
+        <!--        Check Mark Icon Ending-->
+
+        <!--        Order Summary Header-->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/orderSummaryHeader"
+            android:paddingTop="40dp"
+            android:paddingBottom="16dp"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+        <!--        Order Summary Header Ending-->
+
+
+        <!--        Print Type Summary-->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <!--            Icon Printing -->
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:src="@drawable/outline_deployed_code_24"
+                app:tint="@color/green"
+                />
+            <!--            Icon Printing Ending-->
+
+            <!--            Print Type Summary-->
+            <TextView
+                android:id="@+id/printTypeSummaryTxt"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingStart="16dp"
+                android:text="@string/printTypeSummary"
+                android:textSize="24sp"
+                />
+            <!--            Print Type Summary Ending-->
+        </LinearLayout>
+        <!--        Print Type Summary Ending-->
+
+        <!--        Size Summary-->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingTop="10dp">
+            <!--            Icon Size -->
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:src="@drawable/outline_folder_copy_24"
+                app:tint="@color/green"
+                />
+            <!--            Icon Size Ending-->
+            <!--            Size Summary-->
+            <TextView
+                android:id="@+id/printSizeSummaryTxt"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingStart="16dp"
+                android:text="@string/sizeSummary"
+                android:textSize="24sp"
+                />
+            <!--            Size Summary Ending-->
+
+            </LinearLayout>
+        <!--        Size Summary Ending-->
+
+        <!--        Quantity Summary-->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingTop="10dp">
+            <!--            Icon Quantity -->
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:src="@drawable/outline_production_quantity_limits_24"
+                app:tint="@color/green"
+                />
+            <!--            Icon Quantity Ending-->
+            <!--            Quantity Summary-->
+            <TextView
+                android:id="@+id/quantitySummaryTxt"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingStart="16dp"
+                android:text="@string/quantitySummary"
+                android:textSize="24sp"
+                />
+            <!--            Quantity Summary Ending-->
+        </LinearLayout>
+        <!--        Quantity Summary Ending-->
+
+        <!--        Phone Summary-->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingTop="10dp">
+            <!--            Icon Phone -->
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:src="@drawable/outline_phone_in_talk_24"
+                app:tint="@color/green"
+                />
+            <!--            Icon Phone Ending-->
+            <!--            Phone Summary-->
+            <TextView
+                android:id="@+id/phoneSummaryTxt"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingStart="16dp"
+                android:text="@string/subtotalSummary"
+                android:textSize="24sp"
+                />
+            <!--            Phone Summary Ending-->
+        </LinearLayout>
+        <!--        Phone Summary Ending-->
+
+        <!--        Discount Summary-->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingTop="10dp">
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:src="@drawable/outline_account_balance_wallet_24"
+                app:tint="@color/green"
+                />
+            <TextView
+                android:id="@+id/discountTxtView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingStart="16dp"
+                android:text="@string/subtotalSummary"
+                android:textSize="24sp"
+                />
+        </LinearLayout>
+        <!--        Discount Summary Ending-->
+
+        <!--        Subtotal Summary-->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingTop="10dp">
+            <!--            Icon Subtotal -->
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:src="@drawable/outline_attach_money_24"
+                app:tint="@color/green"
+                />
+            <!--            Icon Subtotal Ending-->
+            <!--            Subtotal Summary-->
+            <TextView
+                android:id="@+id/totalSummaryTxt"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingStart="16dp"
+                android:text="@string/subtotalSummary"
+                android:textSize="24sp"
+                />
+            <!--            Subtotal Summary Ending-->
+        </LinearLayout>
+        <!--        Subtotal Summary Ending-->
+
+        <!--        Tax Summary-->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingTop="10dp">
+            <!--            Icon Tax -->
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:src="@drawable/outline_account_balance_wallet_24"
+                app:tint="@color/green"
+                />
+            <!--            Icon Tax Ending-->
+            <!--            Tax Summary-->
+            <TextView
+                android:id="@+id/taxSummaryTxt"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingStart="16dp"
+                android:text="@string/taxSummary"
+                android:textSize="24sp"
+                />
+            <!--            Tax Summary Ending-->
+        </LinearLayout>
+        <!--        Tax Summary Ending-->
+
+        <!--        Total Summary-->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingTop="10dp">
+            <!--            Icon Total -->
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:src="@drawable/outline_receipt_24"
+                app:tint="@color/green"
+                />
+            <!--            Icon Total Ending-->
+            <!--            Total Summary-->
+            <TextView
+                android:id="@+id/grandTotalSummaryTxt"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingStart="16dp"
+                android:text="@string/totalSummary"
+                android:textSize="24sp"
+                />
+            <!--            Total Summary Ending-->
+
+        </LinearLayout>
+        <!--        Total Summary Ending-->
+
+
+
+    </LinearLayout>
+
+</ScrollView>

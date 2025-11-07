@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp"
+        android:paddingTop="50dp">
+
+        <!--        Textview for app header-->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/app_header"
+            android:layout_gravity="center"
+            android:textStyle="bold"
+            android:textSize="24sp"
+
+            android:textColor="@color/blue"
+            />
+        <!--        end of textview for app header-->
+
+        <!--        Divider-->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="@android:color/darker_gray"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            />
+        <!--        end of divider-->
+
+        <!--    TextView for Print Type Selection -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/printTypeTextView"
+            android:layout_marginTop="24dp"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            />
+        <!--   end of printType Selection     -->
+
+        <!--    Toggle Button Group for Workout Type Selection -->
+        <com.google.android.material.button.MaterialButtonToggleGroup
+            android:id="@+id/printTypeToggleButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:singleSelection="true"
+            app:selectionRequired="true"
+            android:paddingVertical="16dp"
+            android:layout_gravity="center">
+
+            <Button
+                style="?attr/materialButtonOutlinedStyle"
+                android:id="@+id/photoBtn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/toggle_btn_text_color"
+                android:backgroundTint="@color/toggle_btn_color"
+                android:text="@string/photoToggleButton"/>
+            <Button
+                style="?attr/materialButtonOutlinedStyle"
+                android:id="@+id/canvasBtn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/toggle_btn_text_color"
+                android:backgroundTint="@color/toggle_btn_color"
+                android:text="@string/canvasToggleButton" />
+
+        </com.google.android.material.button.MaterialButtonToggleGroup>
+        <!--    End of Toggle Button Group for Workout Type Selection -->
+
+        <!--   TextView for Size Selection     -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/sizeTextView"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            />
+        <!--   end of Size Selection     -->
+
+        <!--    Toggle Button Group for Size Selection -->
+        <com.google.android.material.button.MaterialButtonToggleGroup
+            android:id="@+id/sizeToggleButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:singleSelection="true"
+            app:selectionRequired="true"
+            android:paddingVertical="16dp"
+            android:layout_gravity="center">
+
+            <Button
+                style="?attr/materialButtonOutlinedStyle"
+                android:id="@+id/smallSizeBtn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/toggle_btn_text_color"
+                android:backgroundTint="@color/toggle_btn_color"
+                android:text="@string/sizeSmallPhotoToggleButton" />
+            <Button
+                style="?attr/materialButtonOutlinedStyle"
+                android:id="@+id/mediumSizeBtn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/toggle_btn_text_color"
+                android:backgroundTint="@color/toggle_btn_color"
+                android:text="@string/sizeMediumPhotoToggleButton" />
+            <Button
+                style="?attr/materialButtonOutlinedStyle"
+                android:id="@+id/largeSizeBtn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/toggle_btn_text_color"
+                android:backgroundTint="@color/toggle_btn_color"
+                android:text="@string/sizeLargePhotoToggleButton" />
+        </com.google.android.material.button.MaterialButtonToggleGroup>
+        <!--    End of Toggle Button Group for Size Selection -->
+
+        <!--   Layout for Quantity Selection     -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginVertical="24dp"
+            android:weightSum="1">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/quantityTextView"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:layout_marginEnd="16dp"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="horizontal"
+                android:gravity="end">
+
+                <Button
+                    style="?attr/materialIconButtonFilledStyle"
+                    android:id="@+id/reduceQtyBtn"
+                    android:layout_width="50dp"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@color/blue"
+                    android:textStyle="bold"
+                    android:text="@string/reduceQuantityBtn"/>
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edtQuantity"
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:inputType="number"
+                    android:maxLength="10"
+                    android:gravity="center"
+                    android:enabled="false"
+                    android:text="@string/quantityValue"
+                    android:textSize="18sp"
+                    android:layout_marginHorizontal="16dp"
+                    />
+
+                <Button
+                    style="?attr/materialIconButtonFilledStyle"
+                    android:id="@+id/increaseQtyBtn"
+                    android:layout_width="50dp"
+                    android:backgroundTint="@color/blue"
+                    android:layout_height="wrap_content"
+                    android:textStyle="bold"
+                    android:text="@string/increaseQuantityBtn"/>
+            </LinearLayout>
+        </LinearLayout>
+        <!--   end of Layout for Quantity Selection     -->
+
+
+        <!--   TextView for Phone Number Input     -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/phoneTxtView"
+            android:text="@string/phoneTextView"
+            android:layout_marginTop="24dp"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            />
+        <!--   end of Phone Number Input     -->
+
+        <!--    Text Input Layout for Phone Number Input -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/edtPhoneNumber"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            >
+
+            <!--           I would have used phone but that accepts symbols like + and () and we only want digits-->
+            <com.google.android.material.textfield.TextInputEditText
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="number"
+                android:hint="@string/phoneHint"
+                />
+
+        </com.google.android.material.textfield.TextInputLayout>
+        <!--    End of Text Input Layout for Phone Number Input -->
+
+        <!--   TextView for Discount Input     -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/discountTxtView"
+            android:text="@string/discountCodeTextView"
+            android:layout_marginTop="24dp"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            />
+        <!--   end of Discount Input     -->
+
+        <!--    Text Input Layout for Discount Input -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/edtDiscountCode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            >
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/discountHint"
+                />
+
+        </com.google.android.material.textfield.TextInputLayout>
+        <!--    End of Text Input Layout for Discount Input -->
+
+        <!--   Switch for Delivery Selection     -->
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/deliverySwitch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            app:thumbTint="@color/white"
+            app:trackTint="@color/switch_track_tint"
+            android:layout_marginVertical="24dp"
+            android:textSize= "16sp"
+            android:text="@string/warmupSwitchLabel"/>
+        <!--   end of Switch for Delivery Selection     -->
+
+        <!--    Button to Log Order -->
+        <Button
+            style="?attr/materialIconButtonFilledStyle"
+            android:id="@+id/submitBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/blue"
+            android:textStyle="bold"
+            android:text="@string/logOrderButton"/>
+        <!--    End of Button to Log Order -->
+
+    </LinearLayout>
+</ScrollView>

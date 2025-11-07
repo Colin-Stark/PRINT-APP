@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">Collins_PRINT</string>
+    <string name="app_header">Create your print order</string>
+    <string name="printTypeTextView"> Select print type</string>
+    <string name="photoToggleButton">Photo</string>
+    <string name="canvasToggleButton">Canvas</string>
+    <string name="sizeTextView">Select print size</string>
+    <string name="sizeSmallPhotoToggleButton">4 x 6</string>
+    <string name="sizeMediumPhotoToggleButton">6 x 8</string>
+    <string name="sizeLargePhotoToggleButton">8 x 12</string>
+    <string name="sizeSmallCanvasToggleButton">12 x 16</string>
+    <string name="sizeMediumCanvasToggleButton">16 x 20</string>
+    <string name="sizeLargeCanvasToggleButton">18 x  24</string>
+    <string name="phoneTextView">Enter phone number</string>
+    <string name="phoneHint">e.g. 4378188013</string>
+    <string name="discountCodeTextView">Discount Code (Optional) </string>
+    <string name="discountHint">e.g. SAVE20</string>
+    <string name="quantityTextView">Quantity</string>
+    <string name="reduceQuantityBtn"> - </string>
+    <string name="increaseQuantityBtn"> + </string>
+    <string name="quantityValue">1</string>
+    <string name="warmupSwitchLabel"> Add Delivery ($ 5.99 ) </string>
+    <string name="logOrderButton">Place Order</string>
+    <string name="orderConfirmHeader">Order Confirmed</string>
+    <string name="orderSummaryHeader">Order Summary</string>
+    <string name="printTypeSummary"> rd</string>
+    <string name="sizeSummary"> </string>
+    <string name="quantitySummary"> </string>
+    <string name="discountTxtView"> </string>
+    <string name="subtotalSummary"> Subtotal: </string>
+    <string name="taxSummary"> Tax (13%): </string>
+    <string name="totalSummary"> Total: </string>
+
+    <string name="print_type_summary">Print Type: %1$s</string>
+    <string name="size_summary">Size: %1$s</string>
+    <string name="quantity_summary">Quantity: %1$d</string>
+    <string name="phone_summary">Phone Number: %d</string>
+    <string name="discount_summary">Discount: $%.2f</string>
+    <string name="subtotal_summary">Subtotal: $%1$.2f</string>
+    <string name="tax_summary">Tax (13%%): $%1$.2f</string>
+    <string name="total_summary">Total: $%1$.2f</string>
+
+
+</resources>
